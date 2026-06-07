@@ -1,0 +1,6 @@
+username,password,expected
+tomsmith,SuperSecretPassword!,success
+wrong,wrong,error
+tomsmith,wrong,error
+admin,admin123,error
+user,pass,error
